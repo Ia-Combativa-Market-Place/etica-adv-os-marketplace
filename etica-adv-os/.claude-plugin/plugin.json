@@ -1,0 +1,8 @@
+{
+  "name": "etica-adv-os",
+  "version": "0.1.0",
+  "description": "Sistema operacional do advogado no ético-disciplinar da OAB. Dual: atende quem se defende no TED e quem representa. 48 skills em 9 camadas — consultivo de publicidade (Provimento 205/2021), infrações do art. 34, dosimetria, TAC, prescrição, rito no TED e recursos internos da OAB. Base federal (Estatuto, Regulamento Geral, Código de Ética, Súmulas e Provimentos) com o rito da Seccional de São Paulo detalhado.",
+  "author": {
+    "name": "Sbroggio Advocacia & IA Combativa"
+  }
+}

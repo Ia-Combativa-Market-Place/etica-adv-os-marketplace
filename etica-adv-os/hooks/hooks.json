@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '[etica-adv-os] Ético-disciplinar OAB carregado. Use /etica para abrir o caso — o master identifica se você move ou responde.'"
+          }
+        ]
+      }
+    ]
+  }
+}

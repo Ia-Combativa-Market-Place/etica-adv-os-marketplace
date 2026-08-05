@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "etica-adv-os-marketplace",
+  "description": "Marketplace oficial do plugin Ética Adv-OS. Ético-disciplinar da OAB: defesa no TED, representação e consultivo de publicidade.",
+  "owner": {
+    "name": "Sbroggio Advocacia & IA Combativa"
+  },
+  "plugins": [
+    {
+      "name": "etica-adv-os",
+      "source": "./etica-adv-os",
+      "description": "Sistema operacional do advogado no ético-disciplinar da OAB. Dual: atende quem se defende no TED e quem representa. 48 skills em 9 camadas — consultivo de publicidade (Provimento 205/2021), as 30 infrações do art. 34, dosimetria, TAC, prescrição, rito no TED e recursos internos da OAB. Base federal (Estatuto, Regulamento Geral, Código de Ética, Súmulas e Provimentos) com o rito da Seccional de São Paulo detalhado.",
+      "author": {
+        "name": "Sbroggio Advocacia & IA Combativa"
+      }
+    }
+  ]
+}
