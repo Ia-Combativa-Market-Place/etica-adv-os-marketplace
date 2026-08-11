@@ -16,6 +16,22 @@
 > 11/08/2026 em diante, para quem chega ao repositório sem ter adquirido.
 
 
+> ## ⚖️ Este repositório NÃO é software livre
+>
+> O código fica visível para viabilizar a instalação no Claude/Cowork — não porque seja gratuito.
+>
+> **ETICA ADV-OS — R$ 398,00, pagamento único** (sem assinatura, sem recorrência)
+> 👉 **[Adquirir a licença](https://pay.kirvano.com/926664f8-afd9-4e49-bedb-695ef0ca2b30)**
+>
+> **Ao forkar ou clonar este repositório você adere à [licença de uso](LICENSE)**, devendo efetuar o
+> pagamento no link acima e enviar o comprovante para **luis@sbroggio.com.br**.
+>
+> Os forks são públicos no GitHub e são registrados pelo titular (data, conta e repositório).
+>
+> **Já comprou?** Nada a fazer — sua licença cobre o uso e o fork para instalação. Este aviso vale de
+> 11/08/2026 em diante, para quem chega ao repositório sem ter adquirido.
+
+
 Sistema operacional do advogado no **ético-disciplinar**. Atende **os dois lados**: quem
 se defende num processo no TED e quem representa.
 
